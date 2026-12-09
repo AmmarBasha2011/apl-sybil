@@ -1,20 +1,20 @@
 {
-  "name": "sybil",
-  "package": "sybil",
-  "version": "1.0.0",
-  "title": "مكتبة sybil — مكتبة sybil للغة APL للغة APL",
-  "description": "مكتبة sybil للغة APL. كلمات عربية للغة APL تلف حزمة sybil.",
-  "entry": "sybil_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sybil"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sybil"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sybil"
+ "name": "sybil",
+ "package": "sybil",
+ "version": "1.0.0",
+ "title": "مكتبة sybil للغة APL",
+ "description": "مكتبة sybil للغة APL. كلمات عربية للغة APL تلف حزمة sybil.",
+ "entry": "sybil_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sybil"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sybil"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sybil"
 }
