@@ -3,7 +3,7 @@
  "package": "sybil",
  "version": "1.0.0",
  "title": "مكتبة sybil للغة APL",
- "description": "مكتبة sybil للغة APL. كلمات عربية للغة APL تلف حزمة sybil.",
+ "description": "اختبار الأمثلة في الشيفرة والتوثيق بأسماء عربية: الاستخراج والتقييم.",
  "entry": "sybil_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
