@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة sybil للغة APL
 
 مكتبة sybil للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sybil`.
